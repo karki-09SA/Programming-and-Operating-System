@@ -100,20 +100,7 @@ int main() {
 
     return 0;
 }
-```
 
-### Flow diagram
-
-```mermaid
-flowchart TD
-    A([Start]) --> B["my_pid = getpid()"]
-    B --> C["my_ppid = getppid()"]
-    C --> D[Print PID]
-    D --> E[Print parent PID]
-    E --> F[Print sleeping message]
-    F --> G[sleep 20 seconds]
-    G --> H([return 0 and exit])
-```
 
 ### Commands
 
@@ -164,20 +151,7 @@ int main() {
         return 1; // Tell OS: Error
     }
 }
-```
 
-### Flow diagram
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Ask for a number]
-    B --> C[Read num with scanf]
-    C --> D{"num > 0 ?"}
-    D -- yes --> E[Print Success]
-    E --> F([return 0])
-    D -- no --> G[Print Failure]
-    G --> H([return 1])
-```
 
 ### Commands
 
@@ -238,17 +212,6 @@ int main() {
     printf("Hello, %s! Welcome to OS Class.\n", name);
     return 0;
 }
-```
-
-### Flow diagram
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Print Enter your name]
-    B --> C["Read name from stdin with scanf"]
-    C --> D["Print Hello name, Welcome to OS Class"]
-    D --> E([return 0 and exit])
-```
 
 ### Commands
 
@@ -303,22 +266,7 @@ int main() {
         return 1; // Failure/Abort
     }
 }
-```
 
-### Flow diagram
-
-```mermaid
-flowchart TD
-    A([Start]) --> B["Print PID with getpid()"]
-    B --> C[Ask Do you want to continue]
-    C --> D[Read choice with scanf]
-    D --> E{"choice == 1 ?"}
-    E -- yes --> F[Print Continuing]
-    F --> G[sleep 5 seconds]
-    G --> H([return 0])
-    E -- no --> I[Print Exiting]
-    I --> J([return 1])
-```
 
 ### Commands
 
