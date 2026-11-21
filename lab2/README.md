@@ -299,3 +299,7 @@ The two runs got different PIDs (37 and 38), so every time I start the program t
 Run 1 waited 5 seconds and run 2 did not, so the choice changes how long the process lives as well as the exit code.
 
 ---
+
+## Conclusion
+
+This lab showed me that a C program is a process that the Linux kernel manages. I used `getpid()` and `getppid()` to see the IDs of my own process, `sleep()` to keep it alive long enough to inspect with `ps`, and return codes to tell the shell if it worked, which I read with `echo $?`. The part that surprised me was the parent PID being 1 inside Docker, because the lab sheet showed a much bigger number.
