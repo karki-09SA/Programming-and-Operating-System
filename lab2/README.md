@@ -36,22 +36,6 @@ int main() {
     printf("I am finished.\n");
     return 0;
 }
-```
-
-### Flow diagram
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Print I am starting]
-    B --> C[i = 1]
-    C --> D{"i <= 30 ?"}
-    D -- yes --> E[sleep 1 second]
-    E --> F[i = i + 1]
-    F --> D
-    D -- no --> G[Print I am finished]
-    G --> H([return 0 and exit])
-```
-
 ### Commands
 
 Terminal 1:
